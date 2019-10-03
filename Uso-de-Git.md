@@ -1,4 +1,5 @@
 # Conociendo uso de Git
+![](https://raw.githubusercontent.com/HernanSan/programacion-1920/master/32504626616_c10bdc24c0_b.jpg)
 ### Listado de Comandos preincipales 
 1. _**Git Clone**_ [direccion del repositorio]
 
