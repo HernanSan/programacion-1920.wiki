@@ -28,8 +28,7 @@ _**Programación orientada a objetos:**_
 
 _**Programación Reactiva:**_
 * Un programa consiste en la especificación del flujo de datos entre operaciones.
-* Las variables se encuentran ligadas a las operaciones que proporcionan sus valores. Un cambio de valor de una variable
-* se propaga a todas las operaciones en que participa.
+* Las variables se encuentran ligadas a las operaciones que proporcionan sus valores. Un cambio de valor de una variabl se propaga a todas las operaciones en que participa.
 
 ### Referencias
 
