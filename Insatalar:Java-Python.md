@@ -32,7 +32,7 @@ _**1. Entramos al link para poder descargarlo y elegimos el que sea compatible c
 
 <img src="https://raw.githubusercontent.com/HernanSan/programacion-1920/master/Imagenes/imagenes%20Python/1.png" width="1000">
 
-_**2. Abrimos y ejecutamos el lenguaje de programación para que comienze la instalación. **_
+_**2. Abrimos y ejecutamos el lenguaje de programación para que comienze la instalación.**_
 
 ![](https://raw.githubusercontent.com/HernanSan/programacion-1920/master/Imagenes/imagenes%20Python/2.png)
 
