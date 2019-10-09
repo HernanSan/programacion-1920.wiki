@@ -1,8 +1,7 @@
 # Java
 _**1. Abrir el navegador y colocar el link de descarga.**_
 
-
-<img src="https://raw.githubusercontent.com/HernanSan/programacion-1920/master/1.png" width="700"> 
+<img src="https://raw.githubusercontent.com/HernanSan/programacion-1920/master/Imagenes/1.png" width="700">
 
 **_2. Instalamos el programa que sea compatible con nuestro ordenador._**
 
