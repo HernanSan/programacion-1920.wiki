@@ -1,4 +1,7 @@
-# Instalacion de Java 
+# Java
 1. Abrir el navegador y colocar el link de descarga 
 
-file:///C:/Users/Pato/Documents/HernanSanchez/Programacion/Imagenes/Instalar-Java/1.png
+
+<img src="https://raw.githubusercontent.com/HernanSan/programacion-1920/master/1.png" width="700"> 
+
+2. 
