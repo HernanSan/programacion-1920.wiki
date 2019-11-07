@@ -1,8 +1,8 @@
- Operadores lógicos
+ # Operadores lógicos
 
 Estos son los distintos tipos de operadores con los que puede trabajar con valores booleanos, los llamados operadores lógicos o condicionales:
 
- Operador and
+ ### Operador and
 
 El operador and evalúa si el valor del lado izquierdo y el lado derecho se cumple.
 
@@ -10,13 +10,13 @@ True and False
 
 False
 
- Operador or
+ ### Operador or
 
 El operador or evalúa si el valor del lado izquierdo o el lado derecho se cumple.
 
  True or False
 True
- Operador not
+ ### Operador not
 
 El operador not devuelve el valor opuesto la valor booleano.
 
@@ -28,49 +28,49 @@ Si la expresión es True el valor devuelto es False, de lo contrario si la expre
  not False
 True
 
- Operadores aritméticos
+# Operadores aritméticos
 
 Los valores numéricos son además el resultado de una serie de operadores aritméticos y matemáticos:
 
- Operador Suma
+ ### Operador Suma
 
 El operador + suma los valores de tipo de datos numéricos.
 
 >>> 3 + 2
 5 
 
-Operador Resta
+### Operador Resta
 
 El operador - resta los valores de tipo de datos numéricos.
 
 >>> 4 - 7
 -3
 
- Operador Negación
+ ### Operador Negación
 
 El operador - asigna un valor negativo a un tipo de datos numéricos.
 
 >>> -7
 -7
-3.4.4. Operador Multiplicación
+ ### Operador Multiplicación
 
 El operador * multiplica los valores de tipo de datos numéricos.
 
 >>> 2 * 6
 12
-3.4.5. Operador Exponentes
+### Operador Exponentes
 
 El operador ** calcula el exponente entre valores de tipo de datos numéricos.
 
 >>> 2 ** 6
 64
-3.4.6. Operador división
+ ### Operador división
 
 El operador división el resultado que se devuelve es un número real.
 
 >>> 3.5 / 2
 1.75
- Operador división entera
+ ### Operador división entera
 
 El operador división entera el resultado que se devuelve es solo la parte entera.
 
@@ -89,13 +89,13 @@ r = float(3) / 2
 
 Esto es así porque cuando se mezclan tipos de números, Python convierte todos los operandos al tipo más complejo de entre los tipos de los operandos.
 
- Operador Módulo
+ ### Operador Módulo
 
 El operador módulo no hace otra cosa que devolver el resto de la división entre los dos operandos. En el ejemplo, 7 / 2 sería 3, con 1 de resto, luego el módulo es 1.
 
 >>> 7 % 2
 1
- Orden de precedencia
+ ### Orden de precedencia
 
 El orden de precedencia de ejecución de los operadores aritméticos es:
 
@@ -113,10 +113,10 @@ Más igualmente usted puede omitir este orden de precedencia de ejecución de lo
 >>> 2**(1/12)
 1.059463094359295
 
- Operadores relacionales
+ # Operadores relacionales
 Los valores booleanos son además el resultado de expresiones que utilizan operadores relacionales (comparaciones entre valores):
 
-3.5.1. Operador ==
+ ### Operador ==
 El operador == evalua que los valores sean iguales para varios tipos de datos.
 
 >>> 5 == 3
@@ -129,7 +129,7 @@ False
 True
 >>> type("Plone") == str
 True
-3.5.2. Operador !=
+ ### Operador !=
 El operador != evalua si los valores son distintos.
 
 >>> 5 != 3
@@ -138,23 +138,32 @@ True
 True
 >>> "Plone" != False
 True
-3.5.3. Operador <
+ ### Operador <
 El operador < evalua si el valor del lado izquierdo es menor que el valor del lado derecho.
 
 >>> 5 < 3
 False
-3.5.4. Operador >
+### Operador >
 El operador > evalua si el valor del lado izquierdo es mayor que el valor del lado derecho.
 
 >>> 5 > 3
 True
-3.5.5. Operador <=
+### Operador <=
 El operador <= evalua si el valor del lado izquierdo es menor o igual que el valor del lado derecho.
 
 >>> 5 <= 3
 False
-3.5.6. Operador >=
+### Operador >=
+
 El operador >= evalua si el valor del lado izquierdo es mayor o igual que el valor del lado derecho.
 
 >>> 5 >= 3
 True
+
+# Referencias: 
+
+https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion3/operadores_relacionales.html
+
+https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion3/operadores_aritmeticos.html
+
+https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion4/operadores_logicos.html
